@@ -19,7 +19,8 @@ func (e *MyEvent ) Describe() string {
 }
 
 func (e *MyEvent ) Listen() error {
-	for range time.NewTicker(e.Interval * time.Second) {
+        seconds := time.Duration(e.Interval) * time.Second
+	for range time.NewTicker(seconds) {
                 e.Trigger()
         }
 }
