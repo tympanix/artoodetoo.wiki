@@ -12,7 +12,7 @@ type MyEvent struct {
 }
 
 func init() {
-	event.Register(new(MyEvent ))
+	event.Register(new(MyEvent))
 }
 
 func (e *MyEvent ) Describe() string {
