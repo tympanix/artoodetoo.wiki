@@ -21,4 +21,4 @@ func (a *MyAction) Execute() {
 	a.Sum = a.A + a.B
 }
 ```
-Input for the action is noted by the `io:"input"` tag, output by the `io:"output"` tag. The concrete action is implemented in the `Execute()` method. In this case, it computes the sum, and places the result into the `Sum` field, which is an output value for `MyAction`.
+Input for the action is noted by the `io:"input"` tag, output by the `io:"output"` tag. The concrete action is implemented in the `Execute()` method. In this case, it computes the sum, and places the result into the `Sum` field, which is an output value for `MyAction`. The `init()` function is mandatory (by that name exactly) and registers the action into the application when the application starts.
