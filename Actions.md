@@ -25,4 +25,4 @@ Input for the action is noted by the `io:"input"` tag, output by the `io:"output
 
 Dont forget to import your package, in which your actions reside in the [plugins.go](https://github.com/Tympanix/automato/blob/master/plugins.go) file. In the above example the package name is `myaction`.
 
-The name of the actions will be the name of the package and the name of the action type. In this example the action name would be `myaction.MyAction`.
+The name of the action will be the name of the package and the name of the action type. In this example the action name would be `myaction.MyAction`.
