@@ -3,6 +3,8 @@
 ```golang
 package myevent
 
+import "time"
+
 type MyEvent struct {
 	event.Base
 	Interval int `json:"input"`
