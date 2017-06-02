@@ -7,8 +7,8 @@ import "time"
 
 type MyEvent struct {
 	event.Base
-	Interval int `json:"input"`
-        Count    int `json:"output"`
+	Interval int `io:"input"`
+        Count    int `io:"output"`
 }
 
 func init() {
