@@ -19,7 +19,7 @@ func (e *MyEvent) Describe() string {
 	return "An example event"
 }
 
-func (e *MyEvent) Listen() error {
+func (e *MyEvent) Listen(stop <-chan struct{}) error {
         seconds := time.Duration(e.Interval) * time.Second
 	for range time.NewTicker(seconds) {
                 e.Count++
